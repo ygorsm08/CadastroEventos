@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="CadastroEventos.MainPage"
+    Title="Cadastro de Evento">
+
+    <ScrollView>
+        <VerticalStackLayout
+        Spacing="16"
+        Padding="20">
+
+            <!-- Título -->
+            <Label Text="📋 Cadastro de Evento"
+             FontSize="22" FontAttributes="Bold"
+             HorizontalOptions="Center"
+             Margin="0,10,0,0"/>
+
+            <!-- Nome do Evento -->
+            <Label Text="Nome do Evento" FontAttributes="Bold"/>
+            <Entry x:Name="EntryNome"
+             Placeholder="Ex: Conferência de TI 2025"
+             Text="{Binding Nome}"/>
+
+            <!-- Data de Início -->
+            <Label Text="Data de Início" FontAttributes="Bold"/>
+            <DatePicker x:Name="PickerInicio"
+                  Date="{Binding DataInicio}"
+                  Format="dd/MM/yyyy"/>
+
+            <!-- Data de Término -->
+            <Label Text="Data de Término" FontAttributes="Bold"/>
+            <DatePicker x:Name="PickerTermino"
+                  Date="{Binding DataTermino}"
+                  Format="dd/MM/yyyy"/>
+
+            <!-- Número de Participantes -->
+            <Label Text="Número de Participantes" FontAttributes="Bold"/>
+            <Entry x:Name="EntryParticipantes"
+             Placeholder="Ex: 150"
+             Keyboard="Numeric"
+             Text="{Binding NumeroParticipantes}"/>
+
+            <!-- Local -->
+            <Label Text="Local do Evento" FontAttributes="Bold"/>
+            <Entry x:Name="EntryLocal"
+             Placeholder="Ex: Centro de Convenções SP"
+             Text="{Binding Local}"/>
+
+            <!-- Custo por Participante -->
+            <Label Text="Custo por Participante (R$)" FontAttributes="Bold"/>
+            <Entry x:Name="EntryCusto"
+             Placeholder="Ex: 250,00"
+             Keyboard="Numeric"
+             Text="{Binding CustoPorParticipante}"/>
+
+            <!-- Botão de Cadastrar -->
+            <Button Text="Cadastrar Evento"
+              Clicked="OnCadastrarClicked"
+              BackgroundColor="#6750A4"
+              TextColor="White"
+              Margin="0,10,0,20"
+              HeightRequest="50"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

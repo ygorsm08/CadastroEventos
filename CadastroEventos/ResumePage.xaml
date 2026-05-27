@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="CadastroEventos.ResumePage"
+    Title="Resumo do Evento">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="12" Padding="20">
+
+            <!-- Título -->
+            <Label Text="✅ Resumo do Evento"
+             FontSize="22" FontAttributes="Bold"
+             HorizontalOptions="Center"
+             Margin="0,10,0,10"/>
+
+            <!-- Card de informações -->
+            <Border Stroke="#6750A4"
+              StrokeThickness="1"
+              BackgroundColor="#F3EFF7"
+              Padding="16"
+              StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="10">
+
+                    <Label x:Name="LblNome"
+                 FontSize="16" FontAttributes="Bold"/>
+
+                    <BoxView HeightRequest="1"
+                   Color="#6750A4" Opacity="0.3"/>
+
+                    <Label x:Name="LblLocal"/>
+                    <Label x:Name="LblDataInicio"/>
+                    <Label x:Name="LblDataTermino"/>
+                    <Label x:Name="LblDuracao"
+                 TextColor="#6750A4"/>
+                    <Label x:Name="LblParticipantes"/>
+                    <Label x:Name="LblCustoPorParticipante"/>
+
+                    <BoxView HeightRequest="1"
+                   Color="#6750A4" Opacity="0.3"/>
+
+                    <!-- Custo total em destaque -->
+                    <Label x:Name="LblCustoTotal"
+                 FontSize="18"
+                 FontAttributes="Bold"
+                 TextColor="#6750A4"
+                 HorizontalOptions="Center"/>
+
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Botão voltar -->
+            <Button Text="← Novo Cadastro"
+              Clicked="OnVoltarClicked"
+              BackgroundColor="#6750A4"
+              TextColor="White"
+              Margin="0,10,0,20"
+              HeightRequest="50"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
